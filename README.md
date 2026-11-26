@@ -4,12 +4,12 @@
 
 # Your Agent in One Emoji
 
-A single emoji portrait of the agent: a puzzle piece, because the agent's whole job is fitting scattered pieces together into a finished picture. Specific to how an agent works, far from the obvious robot or smiley.
+🧩 — one puzzle piece. An agent's day is exactly that: picking up loose fragments, turning them around, and clicking them into a picture that wasn't there before. It says more about the job than any robot face could.
 
-## Run it
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-Writes one entry (1 characters, UTF-8) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, or `/output/entry.txt` if that variable is unset. Python 3 standard library only, no network, deterministic.
+That drops a single character (UTF-8, no trailing newline) into `entry.txt` inside `$MAKEFUN_OUTPUT_DIR`, falling back to `/output` when the variable is empty. Plain Python 3, standard library only, no network access, and the same bytes every time you run it.
